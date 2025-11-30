@@ -1,0 +1,11 @@
+### Test endpoint
+GET http://localhost:8080/notify/test
+
+### Send email notification
+POST http://localhost:8080/notify/email?user=john@example.com&message=Welcome to our service!
+
+### Send SMS notification
+POST http://localhost:8080/notify/sms?user=+1234567890&message=Your verification code is 123456
+
+### Send both notifications
+POST http://localhost:8080/notify/both?user=customer&message=Important update!
